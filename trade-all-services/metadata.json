@@ -1,6 +1,0 @@
-{
-  "name": "Trade All Services",
-  "description": "From chefs to cleaners, drivers, handymen, errands and event planning, everything you need, all in one place.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
